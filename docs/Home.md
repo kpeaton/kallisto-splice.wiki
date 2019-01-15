@@ -5,3 +5,5 @@ Wiki test:
 [Page 2](Page2)
 
 [Page 3](Page3)
+
+[Page 4](Page4)
