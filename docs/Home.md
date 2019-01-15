@@ -1,3 +1,5 @@
+<img src="images/logo.gif" width="400"/>
+
 Wiki test:
 
 [Page 1](Page1)
